@@ -15,3 +15,5 @@
 !.config/alacritty/**
 !.config/ghostty
 !.config/ghostty/**
+!.config/niri
+!.config/niri/**
