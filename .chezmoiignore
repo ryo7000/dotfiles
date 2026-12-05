@@ -1,0 +1,5 @@
+**
+!.zshenv
+!.config
+!.config/zsh
+!.config/zsh/**
