@@ -5,3 +5,5 @@
 !.config
 !.config/zsh
 !.config/zsh/**
+!.config/tmux
+!.config/tmux/**
