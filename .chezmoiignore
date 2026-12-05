@@ -11,3 +11,5 @@
 !.config/git/**
 !.config/yazi
 !.config/yazi/**
+!.config/alacritty
+!.config/alacritty/**
