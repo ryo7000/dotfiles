@@ -13,3 +13,5 @@
 !.config/yazi/**
 !.config/alacritty
 !.config/alacritty/**
+!.config/ghostty
+!.config/ghostty/**
