@@ -1,4 +1,6 @@
 **
+!.chezmoiscripts/
+!.chezmoiscripts/00-check-command.sh
 !.zshenv
 !.config
 !.config/zsh
