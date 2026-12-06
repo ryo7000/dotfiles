@@ -119,8 +119,8 @@ layout {
     // You can also customize the heights that "switch-preset-window-height" (Mod+Ctrl+Shift+R) toggles between.
     // preset-window-heights { }
 
-    // You can change the default width of the new windows.
-    default-column-width { proportion 0.5; }
+    // 新規に開いた時のWindow幅設定
+    default-column-width { proportion 0.8; }
     // If you leave the brackets empty, the windows themselves will decide their initial width.
     // default-column-width {}
 
