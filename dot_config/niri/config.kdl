@@ -301,6 +301,14 @@ window-rule {
     default-column-width {}
 }
 
+window-rule {
+    match app-id="com.mitchellh.ghostty"
+    // ghosttyの半透明設定を可能にする
+    draw-border-with-background false
+    // 最大化して開く
+    open-maximized true
+}
+
 // Open the Firefox picture-in-picture player as floating by default.
 window-rule {
     // This app-id regular expression will work for both:
