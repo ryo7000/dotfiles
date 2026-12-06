@@ -67,9 +67,9 @@ input {
     // 新たにフォーカスされたウィンドウの中央にマウスカーソルを移動
     warp-mouse-to-focus
 
-    // Focus windows and outputs automatically when moving the mouse into them.
-    // Setting max-scroll-amount="0%" makes it work only on windows already fully on screen.
-    // focus-follows-mouse max-scroll-amount="0%"
+    // マウスカーソルの動きに合わせてフォーカスを移動させる際、
+    // 画面の自動スクロール量をモニター幅の10%までに制限する
+    focus-follows-mouse max-scroll-amount="10%"
 }
 
 // You can configure outputs by their name, which you can find
