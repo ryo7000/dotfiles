@@ -72,6 +72,11 @@ input {
     focus-follows-mouse max-scroll-amount="10%"
 }
 
+cursor {
+    xcursor-theme "Bibata-Modern-Amber"
+    xcursor-size 32
+}
+
 output "DP-2" {
     mode "3840x2160@59.997"
     scale 1.5
