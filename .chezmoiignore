@@ -1,0 +1,4 @@
+{{ if ne .osid "linux-gentoo" }}
+.config/niri/**
+.config/xdg-desktop-portal/**
+{{ end }}
