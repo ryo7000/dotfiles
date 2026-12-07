@@ -1,4 +1,5 @@
 {{ if ne .osid "linux-gentoo" }}
+.config/default/**
 .config/niri/**
 .config/xdg-desktop-portal/**
 {{ end }}

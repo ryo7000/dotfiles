@@ -1,0 +1,21 @@
+{{ if eq .osid "linux-gentoo" -}}
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+if [ -t 2 ] && [ -z "${NO_COLOR:-}" ]; then
+    YELLOW='\033[1;33m'
+    RESET='\033[0m'
+else
+    YELLOW=''
+    RESET=''
+fi
+
+package=x11-themes/bibata-xcursors
+portageq has_version / "$package" || {
+    if [ "$?" -eq 1 ]; then
+        printf '%b[WARN]%b %s is not installed.\n' \
+            "$YELLOW" "$RESET" "$package" >&2
+    fi
+}
+{{ end -}}
