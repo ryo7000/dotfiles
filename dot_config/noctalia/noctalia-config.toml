@@ -1,0 +1,32 @@
+[shell]
+lang = "ja"
+
+[shell.launcher]
+# キーボードとマウスの両方のフォーカスが表示されてわかりにくいので
+ignore_mouse = true
+
+[location]
+address = "Tokyo"
+
+[theme]
+mode = "light"
+
+[widget.clock]
+format = "{:%m/%d %a %H:%M}"
+
+[calendar]
+enabled = true
+refresh_minutes = 15
+
+[calendar.account.google_personal]
+type = "google"
+name = "Google Calendar"
+
+[bar.main]
+end = [
+  "tray",
+  "notifications",
+  "battery",
+  "volume",
+  "control-center",
+]
