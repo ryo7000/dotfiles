@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=右ディスプレイをON
+Comment=右側のディスプレイ（DP-3）を有効化
+Exec=niri msg output DP-3 on
+Icon=video-display
+Categories=System;Monitor;
+Terminal=false

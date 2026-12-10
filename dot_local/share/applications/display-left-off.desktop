@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=左ディスプレイをOFF
+Comment=左側のディスプレイ（DP-2）を無効化
+Exec=niri msg output DP-2 off
+Icon=video-display
+Categories=System;Monitor;
+Terminal=false
